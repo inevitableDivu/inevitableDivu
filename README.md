@@ -47,7 +47,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,ts,js,nextjs,react,nodejs,express,nestjs,redux,py,tailwind,postgres,mongodb,aws,docker,git,github,vercel,linux,cpp,rust,vscode,vscodium,vite,supabase,firebase,prisma,postman,arch&perline=9" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,ts,js,nextjs,react,nodejs,express,nestjs,redux,py,tailwind,postgres,mongodb,aws,docker,git,github,vercel,linux,cpp,rust,vscode,vscodium,vite,supabase,firebase,prisma,postman,arch" alt="Tech Stack" />
 </p>
 
 ---
