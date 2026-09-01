@@ -64,9 +64,9 @@
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=inevitableDivu&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=inevitableDivu&theme=tokyonight&hide_border=true&mode=weekly)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=inevitableDivu&theme=tokyonight&hide_border=true)
+<!-- ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=inevitableDivu&theme=tokyonight&hide_border=true) -->
 
 </div>
 
